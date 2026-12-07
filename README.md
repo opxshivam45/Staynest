@@ -207,7 +207,7 @@ The app uses Razorpay in **test mode**:
 ## 👤 Author
 
 **Shivam**
-GitHub: [@Aniket-063](https://github.com/opxshivam45)
+GitHub: [@opxshivam45](https://github.com/opxshivam45)
 
 ---
 
