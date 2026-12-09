@@ -15,7 +15,8 @@ const userSchema = new mongoose.Schema(
 
 // Hash password before save
 userSchema.pre('save', async function (next) {
-  if (!this.isModified('password')) return next()
+  // Skip when the password is unchanged or was already hashed (email-verified signup)
+  if (this.$locals.passwordHashed || !this.isModified('password')) return next()
   this.password = await bcrypt.hash(this.password, 12)
   next()
 })
